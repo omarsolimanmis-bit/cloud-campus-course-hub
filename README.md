@@ -17,8 +17,16 @@ Course materials are often scattered across messaging groups, emails, and person
 
 ## Target Users
 
-_To be completed through Issue #2._
+- University students who need reliable access to course materials.
+- Instructors and teaching assistants who share and update course files.
+- Academic administrators who organise course spaces and manage access.
 
 ## Benefits
 
-_To be completed through Issue #2._
+- Students can find the latest materials quickly in one trusted place.
+- Instructors can update files once instead of sending them through several channels.
+- Version history and cloud backup reduce the risk of losing or using outdated materials.
+
+## Project Scope
+
+This repository presents the idea and demonstrates GitHub collaboration. It does not include application development, a database, a cloud account, or deployment.
